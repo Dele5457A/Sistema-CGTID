@@ -1,5 +1,6 @@
 mvn clean javafx:run
-
+# Video 
+https://youtu.be/NBwQ2SqhkK0
 # Sistema de Gestión de Préstamos y Material del área de soporte técnico CGTID
 
 Sistema de escritorio desarrollado en **JavaFX** y **Maven**, diseñado para la administración integral de inventarios, control de préstamos de equipo, gestión ambiental/kardex, administración de cuentas de usuario con diferentes niveles de privilegios y generación de reportes en Excel.
