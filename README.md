@@ -29,7 +29,7 @@ Esta situación generaba problemáticas críticas como:
 * **Falta de trazabilidad:** Dificultad para conocer en tiempo real qué usuario tiene asignado un equipo específico o el historial de préstamos.
 * **Pérdida de material:** Inexistencia de un mecanismo de validación estricta y control de existencias en el inventario.
 * **Vulnerabilidad en accesos:** Cuentas de usuario sin un esquema de autenticación seguro ni control diferenciado de privilegios (SuperUsuario vs. Operador).
-* **Ausencia de reportes formales:** Retrasos en la recopilación de datos para auditorías o informes institucionales en formatos estandarizados (PDF y Excel).
+* **Ausencia de reportes formales:** Retrasos en la recopilación de datos para auditorías o informes institucionales en formatos estandarizados ( Excel).
 
 Para resolver esta problemática, se desarrolló este sistema de escritorio centralizado que automatiza los procesos, asegura la integridad de los datos mediante una base de datos relacional y aplica encriptación en las credenciales de acceso.
 
@@ -40,7 +40,7 @@ Para resolver esta problemática, se desarrolló este sistema de escritorio cent
 - **Gestión de Préstamos:** Registro y seguimiento de asignaciones de equipo a usuarios.
 - **Módulo Ambiental / Kardex:** Control y registro de movimientos de desecho ambiental y gestión de materiales.
 - **Administración de Usuarios (SuperUsuario):** Panel exclusivo para cambiar roles, activar/inactivar cuentas y eliminar registros con protección de cuentas críticas (`admin`).
-- **Generación de Reportes PDF y Excel:** Exportación dinámica de datos institucionales mediante iText y Apache POI.
+- **Generación de Reportes Excel:** Exportación dinámica de datos institucionales mediante iText y Apache POI.
 
 ---
 
@@ -67,7 +67,7 @@ Sistema-CGTID-main/
 │   ├── controlador/    # Controladores de vistas JavaFX (DesechoAmbiental, Inventario, Prestamos, Usuarios, etc.)
 │   ├── dao/            # Clases de acceso a datos (DAOs)
 │   ├── modelo/         # Clases POJO (Entidades y Reportes)
-│   ├── util/           # Utilidades (Generador de PDF, Generador de Excel con Apache POI, etc.)
+│   ├── util/           # Utilidades ( Generador de Excel con Apache POI, etc.)
 │   ├── App.java        # Clase principal de ejecución
 │   ├── Application.java
 │   └── Main.java       # Lanzador principal de la aplicación
