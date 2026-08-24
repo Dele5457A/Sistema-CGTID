@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="600.0" minWidth="1000.0" prefHeight="749.0" prefWidth="1228.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utng.gtid232.adla.controlador.InicioController">
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="749.0" prefWidth="300.0" styleClass="primary-color" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" prefHeight="150.0" spacing="10.0">
+               <children>
+                  <ImageView fitHeight="100.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@IMG/Universidad_Tecnológica_del_Norte_de_Guanajuato_(UTNG).png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="70.0" fitWidth="70.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@IMG/atencion-al-cliente.png" />
+                     </image>
+                  </ImageView>
+                  <Label text="Soporte Técnico" textFill="WHITE">
+                     <font>
+                        <Font name="Lucida Bright" size="16.0" />
+                     </font>
+                  </Label>
+               </children>
+               <VBox.margin>
+                  <Insets top="20.0" />
+               </VBox.margin>
+            </VBox>
+            <VBox spacing="10.0">
+               <children>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAInicio" prefHeight="45.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="selected-border">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Inicio" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAInventario" prefHeight="45.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark1.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Inventario" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAPrestamos" prefHeight="45.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark7.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Préstamos" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAReportes" prefHeight="45.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/ll.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Reportes" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+                  <!-- Opción Gestión Ambiental -->
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAGestionAmbiental" prefHeight="45.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark1.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Ambiental" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+                  <HBox fx:id="menuUsuarios" alignment="CENTER_LEFT" onMouseClicked="#irAUsuarios" prefHeight="45.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/as.png" />
+                           </image>
+                        </ImageView>
+                        <Label mouseTransparent="true" text="Gestión Usuarios" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="45.0" spacing="15.0" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" nodeOrientation="RIGHT_TO_LEFT" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/ingresar.png" />
+                           </image>
+                        </ImageView>
+                        <Button mnemonicParsing="false" onAction="#cerrarSesion" prefHeight="35.0" prefWidth="140.0" style="-fx-background-color: red; -fx-cursor: hand;" text="Cerrar Sesión" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="15.0" />
+                           </font>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox alignment="CENTER" maxWidth="1.7976931348623157E308" styleClass="secondary-color" BorderPane.alignment="CENTER">
+         <children>
+            <Label maxWidth="Infinity" prefHeight="35.0" styleClass="primary-color" text="Inicio" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="22.0" />
+               </font>
+               <padding>
+                  <Insets bottom="15.0" left="20.0" top="15.0" />
+               </padding>
+            </Label>
+            
+            <VBox alignment="CENTER" spacing="30.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <HBox alignment="CENTER" spacing="30.0">
+                     <children>
+                        <Pane prefHeight="150.0" prefWidth="260.0" style="-fx-background-color: #1E1E4F; -fx-background-radius: 15; -fx-border-color: #3C3D5B; -fx-border-radius: 15;">
+                           <children>
+                              <Label layoutX="20.0" layoutY="20.0" text="Total Equipos" textFill="#8A8AB0">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblTotalEquipos" layoutX="20.0" layoutY="50.0" text="0" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="36.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                        <Pane prefHeight="150.0" prefWidth="260.0" style="-fx-background-color: #1E1E4F; -fx-background-radius: 15; -fx-border-color: #3C3D5B; -fx-border-radius: 15;">
+                           <children>
+                              <Label layoutX="20.0" layoutY="20.0" text="Préstamos Activos" textFill="#8A8AB0">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblPrestamosActivos" layoutX="20.0" layoutY="50.0" text="0" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="36.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                     </children>
+                  </HBox>
+
+                  <HBox alignment="CENTER" spacing="30.0">
+                     <children>
+                        <Pane fx:id="paneStockMinimo" prefHeight="150.0" prefWidth="260.0" style="-fx-background-color: #1E1E4F; -fx-background-radius: 15; -fx-border-color: #3C3D5B; -fx-border-radius: 15; -fx-border-width: 1;">
+                           <children>
+                              <VBox alignment="TOP_LEFT" prefHeight="150.0" prefWidth="260.0" spacing="6.0">
+                                 <children>
+                                    <Label text="Stock Mínimo" textFill="#8A8AB0">
+                                       <font>
+                                          <Font name="System Bold" size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0" VBox.vgrow="ALWAYS">
+                                       <children>
+                                          <Label fx:id="lblStockMinimo" text="0" textFill="WHITE">
+                                             <font>
+                                                <Font name="System Bold" size="36.0" />
+                                             </font>
+                                          </Label>
+                                          <Pane HBox.hgrow="ALWAYS" />
+                                          <ImageView fitHeight="55.0" fitWidth="55.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@IMG/advertencia.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="15.0" left="20.0" right="20.0" top="20.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </Pane>
+                        <VBox alignment="CENTER_LEFT" prefHeight="150.0" prefWidth="260.0">
+                           <children>
+                              <Button mnemonicParsing="false" onAction="#verStockMinimo" prefHeight="45.0" prefWidth="200.0" style="-fx-background-color: #1E1E4F; -fx-cursor: hand; -fx-background-radius: 10;" text="Ver el Stock" textFill="WHITE">
+                                 <font>
+                                    <Font size="16.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </center>
+   <stylesheets>
+      <URL value="@style.css" />
+   </stylesheets>
+</BorderPane>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="749.0" prefWidth="1228.0" style="-fx-background-color: #0d0b1e;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utng.gtid232.adla.controlador.InicioSesionController">
+   <children>
+      <!-- Lateral Izquierdo: Información del Sistema -->
+      <VBox alignment="CENTER" prefHeight="749.0" prefWidth="340.0" spacing="15.0" style="-fx-background-color: #121026;">
+         <padding>
+            <Insets bottom="30.0" left="20.0" right="20.0" top="30.0" />
+         </padding>
+         <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@IMG/Universidad_Tecnológica_del_Norte_de_Guanajuato_(UTNG).png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@IMG/atencion-al-cliente.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true" />
+            <Label text="Soporte Técnico" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label text="CGTI - UTNG" textFill="#a0a0a0">
+               <font>
+                  <Font size="12.0" />
+               </font>
+            </Label>
+            <VBox prefHeight="40.0" prefWidth="100.0" />
+            <Label text="Sistema de Control" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label text="Inventario y Préstamos" textFill="#a0a0a0">
+               <font>
+                  <Font size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+
+      <!-- Panel Derecho: Formulario de Login -->
+      <VBox alignment="CENTER" prefHeight="749.0" prefWidth="888.0" spacing="15.0" HBox.hgrow="ALWAYS">
+         <padding>
+            <Insets bottom="40.0" left="50.0" right="50.0" top="40.0" />
+         </padding>
+         <children>
+            <Label text="Inicio de Sesión" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label text="Ingrese sus credenciales" textFill="#8c8c9b">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            
+            <VBox maxWidth="300.0" spacing="5.0">
+               <children>
+                  <Label text="Usuario" textFill="WHITE">
+                     <font>
+                        <Font size="12.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txtUsuario" onAction="#iniciarSesion" promptText="Nombre de usuario" style="-fx-background-color: #1b1836; -fx-text-fill: white; -fx-prompt-text-fill: #6e6b82; -fx-background-radius: 8; -fx-padding: 8;" />
+               </children>
+               <VBox.margin>
+                  <Insets top="15.0" />
+               </VBox.margin>
+            </VBox>
+            
+            <!-- Campo de Contraseña con el botón del Ojo integrado -->
+            <VBox maxWidth="300.0" spacing="5.0">
+               <children>
+                  <Label text="Contraseña" textFill="WHITE">
+                     <font>
+                        <Font size="12.0" />
+                     </font>
+                  </Label>
+                  <StackPane alignment="CENTER_RIGHT">
+                     <children>
+                        <PasswordField fx:id="txtPassword" onAction="#iniciarSesion" promptText="Ingrese su contraseña" style="-fx-background-color: #1b1836; -fx-text-fill: white; -fx-prompt-text-fill: #6e6b82; -fx-background-radius: 8; -fx-padding: 8 35 8 8;" />
+                        <TextField fx:id="txtVisiblePassword" onAction="#iniciarSesion" promptText="Ingrese su contraseña" style="-fx-background-color: #1b1836; -fx-text-fill: white; -fx-prompt-text-fill: #6e6b82; -fx-background-radius: 8; -fx-padding: 8 35 8 8;" visible="false" />
+                        <Button fx:id="btnOjo" mnemonicParsing="false" onAction="#toggleMostrarPassword" styleClass="eye-button" text="👁">
+                           <StackPane.margin>
+                              <Insets right="8.0" />
+                           </StackPane.margin>
+                        </Button>
+                     </children>
+                  </StackPane>
+               </children>
+            </VBox>
+
+            <Label fx:id="lblMensaje" alignment="CENTER" prefHeight="18.0" prefWidth="300.0" textFill="#ff6b6b">
+               <font>
+                  <Font size="12.0" />
+               </font>
+            </Label>
+
+            <HBox alignment="CENTER" maxWidth="300.0" spacing="15.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#iniciarSesion" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #3b376e; -fx-text-fill: white; -fx-background-radius: 15; -fx-cursor: hand;" text="Iniciar Sesión">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#irARegistro" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #1b1836; -fx-text-fill: white; -fx-background-radius: 15; -fx-cursor: hand;" text="Registrarse">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Button>
+               </children>
+               <VBox.margin>
+                  <Insets top="5.0" />
+               </VBox.margin>
+            </HBox>
+            
+            <Hyperlink onAction="#olvidePassword" text="¿Olvidó su contraseña?" textFill="#8c8c9b" underline="true">
+               <font>
+                  <Font size="12.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="5.0" />
+               </VBox.margin>
+            </Hyperlink>
+            
+            <Label fx:id="lblMensajeOlvido" alignment="CENTER" managed="false" maxWidth="300.0" text="Acuda con el administrador del CGTI" textFill="#ff6b6b" visible="false" wrapText="true">
+               <font>
+                  <Font size="11.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="2.0" />
+               </VBox.margin>
+            </Label>
+            
+            <Label text="© 2026 Sistema de Inventario y Préstamos - CGTI UTNG" textFill="#6e6b82">
+               <font>
+                  <Font size="10.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="30.0" />
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+   </children>
+</HBox>

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="600.0" minWidth="1000.0" prefHeight="749.0" prefWidth="1228.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utng.gtid232.adla.controlador.PrestamosController">
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="749.0" prefWidth="300.0" styleClass="primary-color" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" prefHeight="190.0" prefWidth="340.0" spacing="8.0">
+               <children>
+                  <ImageView fitHeight="90.0" fitWidth="180.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@IMG/Universidad_Tecnológica_del_Norte_de_Guanajuato_(UTNG).png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@IMG/atencion-al-cliente.png" />
+                     </image>
+                  </ImageView>
+                  <Label text="Soporte Técnico" textFill="WHITE">
+                     <font>
+                        <Font name="Lucida Bright" size="15.0" />
+                     </font>
+                  </Label>
+               </children>
+               <VBox.margin>
+                  <Insets top="15.0" />
+               </VBox.margin>
+            </VBox>
+            <VBox prefHeight="450.0" prefWidth="340.0" spacing="12.0">
+               <children>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAInicio" prefHeight="45.0" prefWidth="200.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Inicio" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAInventario" prefHeight="45.0" prefWidth="200.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark1.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Inventario" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAPrestamos" prefHeight="45.0" prefWidth="200.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="selected-border">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark7.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Préstamos" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAReportes" prefHeight="45.0" prefWidth="200.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/ll.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Reportes" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+                  <!-- ITEM AGREGADO: Gestión Ambiental -->
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAGestionAmbiental" prefHeight="45.0" prefWidth="200.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/Bookmark1.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Ambiental" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" onMouseClicked="#irAUsuarios" prefHeight="45.0" prefWidth="200.0" spacing="15.0" style="-fx-cursor: hand;" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/as.png" />
+                           </image>
+                        </ImageView>
+                        <Label text="Gestión Usuarios" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="45.0" prefWidth="200.0" spacing="15.0" styleClass="menu-item">
+                     <children>
+                        <ImageView fitHeight="26.0" fitWidth="26.0" nodeOrientation="RIGHT_TO_LEFT" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@IMG/ingresar.png" />
+                           </image>
+                        </ImageView>
+                        <Button mnemonicParsing="false" onAction="#cerrarSesion" prefHeight="35.0" prefWidth="158.0" style="-fx-background-color: red; -fx-cursor: hand;" text="Cerrar Sesión" textFill="WHITE">
+                           <font>
+                              <Font name="Lucida Bright" size="16.0" />
+                           </font>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="40.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox alignment="TOP_CENTER" maxWidth="1.7976931348623157E308" styleClass="secondary-color" BorderPane.alignment="CENTER">
+         <children>
+            <Label maxWidth="Infinity" prefHeight="35.0" styleClass="primary-color" text="Gestión de Préstamos" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="22.0" />
+               </font>
+               <padding>
+                  <Insets bottom="15.0" left="20.0" top="15.0" />
+               </padding>
+            </Label>
+            
+            <VBox alignment="CENTER" spacing="15.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <GridPane hgap="15.0" vgap="12.0">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="NEVER" minWidth="130.0" prefWidth="130.0" />
+                      <ColumnConstraints hgrow="ALWAYS" minWidth="100.0" />
+                        <ColumnConstraints hgrow="NEVER" minWidth="20.0" prefWidth="30.0" />
+                        <ColumnConstraints hgrow="NEVER" minWidth="130.0" prefWidth="130.0" />
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints minHeight="32.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="32.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                      <RowConstraints minHeight="32.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="32.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <Label text="ID Préstamo:" textFill="WHITE">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtIdPrestamo" prefHeight="32.0" promptText="PR-001" styleClass="text-field" GridPane.columnIndex="1" />
+                        
+                        <Label text="Equipo (ID):" textFill="WHITE" GridPane.columnIndex="3">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtEquipo" prefHeight="32.0" promptText="ID del equipo" styleClass="text-field" GridPane.columnIndex="4" />
+                        
+                        <Label text="Solicitante:" textFill="WHITE" GridPane.rowIndex="1">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtSolicitante" prefHeight="32.0" promptText="Nombre del docente/alumno" styleClass="text-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                        
+                        <Label text="Fecha Salida:" textFill="WHITE" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <DatePicker fx:id="dpFechaSalida" maxWidth="1.7976931348623157E308" prefHeight="32.0" styleClass="text-field" GridPane.columnIndex="4" GridPane.rowIndex="1" />
+                        
+                        <Label text="Fecha Devolución:" textFill="WHITE" GridPane.rowIndex="2">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <DatePicker fx:id="dpFechaDevolucion" maxWidth="1.7976931348623157E308" prefHeight="32.0" styleClass="text-field" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                        
+                        <Label text="Estado:" textFill="WHITE" GridPane.columnIndex="3" GridPane.rowIndex="2">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <ChoiceBox fx:id="cbEstadoPrestamo" maxWidth="1.7976931348623157E308" prefHeight="32.0" style="-fx-background-color: #2b2b40; -fx-mark-color: white; -fx-text-fill: white;" GridPane.columnIndex="4" GridPane.rowIndex="2" />
+                        
+                        <Label text="Condición:" textFill="WHITE" GridPane.rowIndex="3">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <ChoiceBox fx:id="cbCondicion" maxWidth="1.7976931348623157E308" prefHeight="32.0" style="-fx-background-color: #2b2b40; -fx-mark-color: white; -fx-text-fill: white;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                        
+                        <Label text="Cantidad:" textFill="WHITE" GridPane.columnIndex="3" GridPane.rowIndex="3">
+                           <font><Font size="15.0" /></font>
+                        </Label>
+                        <Spinner fx:id="spnCantidad" editable="true" maxWidth="1.7976931348623157E308" prefHeight="32.0" GridPane.columnIndex="4" GridPane.rowIndex="3" />
+                     </children>
+                     <VBox.margin>
+                        <Insets left="30.0" right="30.0" top="15.0" />
+                     </VBox.margin>
+                  </GridPane>
+                  
+                  <HBox alignment="CENTER_LEFT" prefHeight="50.0" spacing="15.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#registrarPrestamo" prefHeight="38.0" prefWidth="130.0" styleClass="edit-button" text="Registrar" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#editarPrestamo" prefHeight="38.0" prefWidth="130.0" styleClass="edit-button" text="Modificar" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#eliminarPrestamo" prefHeight="38.0" prefWidth="130.0" styleClass="edit-button" text="Eliminar" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button mnemonicParsing="false" onAction="#limpiarFormularioPrestamo" prefHeight="38.0" prefWidth="130.0" styleClass="edit-button" text="Limpiar" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Button>
+                     </children>
+                     <padding>
+                        <Insets left="30.0" right="30.0" />
+                     </padding>
+                  </HBox>
+                  
+                  <TableView fx:id="tblPrestamos" prefHeight="250.0" styleClass="table-view" VBox.vgrow="ALWAYS">
+                    <columns>
+                      <TableColumn fx:id="colIdPrestamo" prefWidth="80.0" text="ID" />
+                      <TableColumn fx:id="colEquipo" prefWidth="150.0" text="Equipo" />
+                      <TableColumn fx:id="colSolicitante" prefWidth="150.0" text="Solicitante" />
+                      <TableColumn fx:id="colFechaSalida" prefWidth="100.0" text="F. Salida" />
+                      <TableColumn fx:id="colFechaDevolucion" prefWidth="100.0" text="F. Devolución" />
+                      <TableColumn fx:id="colEstadoPrestamo" prefWidth="90.0" text="Estado" />
+                      <TableColumn fx:id="colCondicion" prefWidth="110.0" text="Condición" />
+                      <TableColumn fx:id="colCantidad" prefWidth="70.0" text="Cantidad" />
+                    </columns>
+                     <VBox.margin>
+                        <Insets bottom="20.0" left="30.0" right="30.0" top="10.0" />
+                     </VBox.margin>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </center>
+   <stylesheets>
+      <URL value="@style.css" />
+   </stylesheets>
+</BorderPane>

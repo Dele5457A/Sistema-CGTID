@@ -1,0 +1,351 @@
+/* ==========================================================================
+   CONFIGURACIÓN GLOBAL (Esto cambia el fondo y textos por defecto)
+   ========================================================================== */
+
+/* Fondo de las ventanas principales (Equivale al secondary-color del PDF) */
+.root {
+    -fx-background-color: #00002C;
+}
+
+/* Forzar a que TODOS los Labels generales del programa sean blancos */
+.label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Clases específicas de tus contenedores */
+.primary-color {
+    -fx-background-color: #13123A;
+}
+
+.secondary-color {
+    -fx-background-color: #00002C;
+}
+
+/* ==========================================================================
+   CAMPOS DE TEXTO (INPUTS) - Adiós al blanco brillante
+   ========================================================================== */
+.text-field {
+    -fx-background-color: #1E1E4F;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #8A8AB0;
+    -fx-background-radius: 5;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+/* Cuando el usuario hace clic en el campo de texto */
+.text-field:focused {
+    -fx-background-color: #242551;
+    -fx-border-color: #FFFFFF;
+}
+
+/* ==========================================================================
+   CHOICEBOX / MENÚS DESPLEGABLES (Diseño armónico y legible)
+   ========================================================================== */
+.choice-box {
+    -fx-background-color: #1E1E4F;
+    -fx-background-radius: 5;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+.choice-box:focused {
+    -fx-border-color: #FFFFFF;
+}
+
+/* Color del texto seleccionado en el control principal */
+.choice-box > .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Flecha desplegable del ChoiceBox */
+.choice-box .open-arrow, 
+.choice-box .arrow {
+    -fx-background-color: #8A8AB0;
+}
+
+/* Fondo de la ventana desplegable */
+.choice-box .context-menu {
+    -fx-background-color: #13123A;
+    -fx-background-radius: 5;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+/* Opciones de la lista desplegable */
+.choice-box .menu-item {
+    -fx-background-color: transparent;
+}
+
+.choice-box .menu-item > .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Efecto cuando pasas el mouse o seleccionas una opción del menú */
+.choice-box .menu-item:focused,
+.choice-box .menu-item:hover {
+    -fx-background-color: #242551;
+}
+
+.choice-box .menu-item:focused > .label,
+.choice-box .menu-item:hover > .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* ==========================================================================
+   BOTONES REDONDEADOS (Estilo Mostacho/Soporte de tus proyectos)
+   ========================================================================== */
+.edit-button {
+    -fx-background-color: #242551;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-border-color: #3C3D5B;
+    -fx-border-width: 1;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: hand;
+}
+
+.edit-button:hover {
+    -fx-background-color: #3C3D5B;
+}
+
+/* ==========================================================================
+   MENÚ LATERAL DE NAVEGACIÓN
+   ========================================================================== */
+.menu-item {
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.menu-item:hover {
+    -fx-background-color: #1E1E4F;
+}
+
+.selected-border {
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 0 0 0 5; /* Línea blanca indicadora a la izquierda */
+    -fx-background-color: #1E1E4F;
+}
+
+/* ==========================================================================
+   TABLAS (TABLEVIEW) COMPLETAMENTE OSCURAS Y LIMPIAS
+   ========================================================================== */
+.table-view {
+    -fx-background-color: #13123A;
+    -fx-background-radius: 8;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+/* Eliminar el espacio o columna blanca de relleno a la derecha */
+.table-view .column-header-background .filler {
+    -fx-background-color: transparent;
+}
+
+/* Fondo de la barra de títulos de la tabla */
+.table-view .column-header-background {
+    -fx-background-color: #242551;
+}
+
+/* Columnas individuales */
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 40;
+}
+
+/* Texto de los títulos de las columnas */
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+/* Celdas de la tabla */
+.table-view .table-cell {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Filas normales de la tabla */
+.table-row-cell {
+    -fx-background-color: #1E1E4F;
+    -fx-text-background-color: #FFFFFF;
+    -fx-border-color: #13123A;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Filas alternas (para que se distingan unas de otras) */
+.table-row-cell:odd {
+    -fx-background-color: #181844;
+}
+
+/* Fila seleccionada por el mouse */
+.table-row-cell:selected {
+    -fx-background-color: #3C3D5B;
+}
+
+/* Texto cuando la tabla está vacía */
+.table-view .placeholder .label {
+    -fx-text-fill: #8A8AB0;
+}
+
+/* ==========================================================================
+   BOTÓN DEL OJO (Mostrar/Ocultar Contraseña)
+   ========================================================================== */
+.eye-button {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-text-fill: #8A8AB0;
+    -fx-font-size: 14px;
+}
+
+.eye-button:hover {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* ==========================================================================
+   DATEPICKER (CALENDARIO OSCURO Y LEGIBLE)
+   ========================================================================== */
+
+/* Input principal del DatePicker */
+.date-picker {
+    -fx-background-color: #1E1E4F;
+    -fx-background-radius: 5;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+.date-picker:focused {
+    -fx-border-color: #FFFFFF;
+}
+
+.date-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Botón desplegable del calendario (icono del calendario) */
+.date-picker > .arrow-button {
+    -fx-background-color: #242551;
+    -fx-background-radius: 0 5 5 0;
+}
+
+.date-picker > .arrow-button:hover {
+    -fx-background-color: #3C3D5B;
+}
+
+.date-picker > .arrow-button > .arrow {
+    -fx-background-color: #8A8AB0;
+}
+
+/* Ventana emergente (Popup) del calendario */
+.date-picker-popup {
+    -fx-background-color: #13123A;
+    -fx-background-radius: 8;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+/* Cabecera del calendario (Mes, Año y flechas < >) */
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #242551;
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup .spinner .button {
+    -fx-background-color: transparent;
+}
+
+.date-picker-popup .spinner .button .left-arrow,
+.date-picker-popup .spinner .button .right-arrow {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Días de la semana (Dom, Lun, Mar...) */
+.date-picker-popup .day-name-cell {
+    -fx-background-color: #13123A;
+}
+
+.date-picker-popup .day-name-cell .text {
+    -fx-fill: #8A8AB0;
+    -fx-font-weight: bold;
+}
+
+/* Celdas de los días del mes */
+.date-picker-popup .calendar-grid {
+    -fx-background-color: #13123A;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: #1E1E4F;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #13123A;
+}
+
+.date-picker-popup .day-cell .text {
+    -fx-fill: #FFFFFF;
+}
+
+/* Días de otros meses (mes anterior/siguiente visibles en la rejilla) */
+.date-picker-popup .day-cell.previous-month,
+.date-picker-popup .day-cell.next-month {
+    -fx-background-color: #13123A;
+}
+
+.date-picker-popup .day-cell.previous-month .text,
+.date-picker-popup .day-cell.next-month .text {
+    -fx-fill: #4A4A70;
+}
+
+/* Día actual / Hoy */
+.date-picker-popup .day-cell.today {
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 1;
+}
+
+/* Día seleccionado o al pasar el mouse */
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #3C3D5B;
+}
+
+.date-picker-popup .day-cell:selected {
+    -fx-background-color: #242551;
+    -fx-text-fill: #FFFFFF;
+}
+
+.date-picker-popup .day-cell:selected .text {
+    -fx-fill: #FFFFFF;
+}
+
+/* ==========================================================================
+   ESTADOS / CONDICIONES (Indicadores de color para la tabla)
+   ========================================================================== */
+
+.condicion-disponible {
+    -fx-text-fill: #2ECC71 !important; /* Verde deslumbrante */
+    -fx-font-weight: bold;
+}
+
+.condicion-prestado {
+    -fx-text-fill: #F39C12 !important; /* Naranja cálido */
+    -fx-font-weight: bold;
+}
+
+.condicion-mantenimiento {
+    -fx-text-fill: #3498DB !important; /* Azul cobalto */
+    -fx-font-weight: bold;
+}
+
+.condicion-baja {
+    -fx-text-fill: #E74C3C !important; /* Rojo alerta */
+    -fx-font-weight: bold;
+}
